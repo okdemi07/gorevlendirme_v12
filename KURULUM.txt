@@ -1,0 +1,27 @@
+Görevlendirme — HTTPS yayın paketi
+=================================
+
+Dosyalar
+--------
+  index.html           Ana uygulama (bunu yükleyin)
+  Gorevlendirme.html   Aynı dosyanın kopyası
+  vercel.json          Vercel için (isteğe bağlı)
+  _headers             Netlify için (isteğe bağlı)
+
+Nasıl yüklenir?
+---------------
+1) Netlify Drop (en kolay):
+   https://app.netlify.com/drop
+   Bu klasörü sürükleyip bırakın.
+
+2) Cloudflare Pages:
+   https://pages.cloudflare.com → Upload assets
+
+3) Vercel:
+   Yeni proje → klasörü yükleyin (Framework: Other)
+   NOT: Zip'i açıp içinde index.html görünen klasörü yükleyin.
+
+4) cPanel / klasik hosting:
+   public_html içine index.html koyun.
+
+Adres örneği: https://siteniz.com
